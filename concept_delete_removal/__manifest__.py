@@ -21,6 +21,7 @@
         'security/ir.model.access.csv',
         'views/delete_removal_config_views.xml',
     ],
+    'images': ['static/description/banner.gif'],
     'post_init_hook': 'post_init_hook',
     'installable': True,
     'application': False,
